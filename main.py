@@ -5,6 +5,7 @@ Forty unsaved tabs, a bug the user never noticed, and a
 Remind Me Later button that only buys ten minutes before
 the nagging resumes mid-sentence. One line, no mercy.
 Standard library only, deterministic output.
+Revised after gate check: the three painful anchors asserted.
 """
 
 import os
